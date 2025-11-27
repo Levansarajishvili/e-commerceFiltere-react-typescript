@@ -76,7 +76,7 @@ const MainContent = () => {
 
       const filteredProducts = getFilteredProducts();
 
-      const totalProducts = 100;
+      const totalProducts = 200;
       const totalPages = Math.ceil(totalProducts / itemsPerPage)
      
       const handlePageChange = (page: number) => {
@@ -136,7 +136,7 @@ const MainContent = () => {
              </div>
           </div>
 
-          <div className="grid grid-cols-4 sm:grid-cols-3 md:grid-cols-4 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 gap-5">
             {filteredProducts.map((product) => (
                 <BookCard
                 key={product.id}
